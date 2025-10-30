@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+body {
+    background: linear-gradient(180deg, #08bdae, #a804a0);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.4);
+}
+
+.titulo-card {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+#pokemon-image {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  filter: brightness(0); 
+  transition: filter 0.5s;
+}
+
+.reveal {
+  filter: brightness(1); 
+}
+.btn-options {
+    margin: 20px auto 0;
+    padding: 10px 30px;
+    border: none;
+    background-color: #ffcb05;
+    color: #2a75bb;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.btn-options:hover {
+    background-color: rgba(255,255,255 , 0.5);
+}
+
+.btn-next {
+    margin: 20px auto 0;
+    padding: 10px 30px;
+    border: none;
+    background-color: #ffcb05;
+    color: #2a75bb;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.btn-next:hover {
+    background-color: #ffdd57;
+}
+
+.flash-effect {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(255,255,0,0.8) 0%, rgba(255,255,0,0) 70%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  z-index: 1000;
+}
+
+.flash-effect.active {
+  opacity: 1;
+  animation: flashAnimation 0.4s ease;
+}
+
+
+@keyframes flashAnimation {
+  0% {
+    opacity: 0.9;
+  }
+  50% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 0;
+  }
+}
